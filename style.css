@@ -1,0 +1,90 @@
+body {
+    font-family: 'Cairo', sans-serif;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+.navbar-item {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    transition: all 0.4s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.navbar-item:hover {
+    color: #d1e8e2;
+    transform: translateY(-2px) scale(1.05);
+}
+
+.bg-custom-gradient {
+    background: linear-gradient(135deg, #23a095 0%, #1a2a4f 100%);
+}
+
+.card {
+    background-color: #23a09544;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 10px 0;
+}
+
+.note-box {
+    background-color: #23a09544;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.note-box:hover {
+    background-color: #23a09566;
+}
+
+.note-content {
+    display: none;
+    margin-top: 10px;
+    padding-left: 10px;
+    border-left: 3px solid #23a095;
+}
+
+.week-box {
+    background-color: #23a09533;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.week-box:hover {
+    background-color: #23a09555;
+}
+
+/* Task Box */
+.task-box {
+    width: 28px;
+    height: 28px;
+    border: 2px solid #888;
+    border-radius: 6px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.task-box:hover {
+    border-color: #23a095;
+}
